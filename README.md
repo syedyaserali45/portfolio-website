@@ -1,6 +1,8 @@
-# Syed Yasir Ali Portfolio
+# 🌐 Syed Yasir Ali Portfolio
 
-Professional portfolio for Syed Yasir Ali, focused on data analytics, MIS reporting, business intelligence and operational analysis.
+Hi, I’m Syed Yasir Ali — a Computer Science graduate exploring the intersection of data, systems, AI awareness, problem solving, and product thinking.
+
+This portfolio is a personal showcase of my learning journey, technical interests, project work, and professional direction.
 
 ## 🚀 Live Website
 
@@ -12,15 +14,14 @@ https://syedyaserali45.github.io/portfolio-website/
 
 
 
-## What this portfolio includes
+## ✨ What this portfolio includes
 
-- Light, dark and system themes
-- Responsive navigation and accessible project dialogs
-- Featured analytics and web projects
-- Skills, experience, education and certifications
-- Product and business explorations
-- Synthetic interactive SYA Analytics Lab
-- Professional services and contact information
+- 📊 Data analytics and MIS-focused thinking
+- 🤖 AI exposure and practical curiosity
+- 💡 Business and product-oriented problem framing
+- 🧠 Computer science foundation and self-directed learning
+- 🖥️ Frontend design and web presentation work
+- 📄 Resume and CV download access
 
 ## 🏗️ Project Structure
 
@@ -36,7 +37,7 @@ https://syedyaserali45.github.io/portfolio-website/
 └── .gitignore              # Git ignore file
 ```
 
-## Run Locally
+## ▶️ Run Locally
 
 1. Open a terminal in the project folder.
 2. Run:
@@ -51,11 +52,22 @@ python app.py
 http://localhost:8000/portfolio.html
 ```
 
-## Key Files
+## 📁 Key Files
 
-- `portfolio.html` — main portfolio page and metadata
-- `styles.css` — centralized responsive Midnight Slate + Teal theme
-- `script.js` — theme, navigation, project modal and analytics lab behavior
+- `portfolio.html` — main portfolio page layout, content, and styling
 - `app.py` — lightweight local server for previewing the website
 - `index.html` — redirect entry for GitHub Pages
-- `assets/` — portfolio visuals, project screenshots and resume
+- `assets/` — portfolio visuals and project screenshots
+- `uploads/` — resume and CV documents
+
+## 📝 Purpose
+
+This repository is meant to present my work, learning path, interests, and professional journey in a clean and modern format for recruiters, collaborators, and visitors.
+
+## 🌟 Highlights
+
+- Responsive portfolio layout
+- Modern dark-themed interface with subtle motion effects
+- Sections for work, journey, education, skills, and contact
+- Public hosting with GitHub Pages
+- Simple local development setup
