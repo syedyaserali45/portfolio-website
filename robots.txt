@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://syedyaserali45.github.io/portfolio-website/sitemap.xml
